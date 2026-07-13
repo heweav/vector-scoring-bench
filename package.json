@@ -1,0 +1,15 @@
+{
+  "name": "vector-scoring-bench",
+  "version": "0.1.0",
+  "description": "Benchmark cosine scoring over a JSON vector set and report p95 latency.",
+  "type": "module",
+  "author": "heweav",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/bench.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
